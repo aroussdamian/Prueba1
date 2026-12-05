@@ -10,10 +10,9 @@ import sys
 import time
 import urllib.parse
 import urllib.request
-from datetime import date
 from typing import Any, Dict, Optional, Tuple
 
-from ai_auditor import dispatch_telegram_alert, extraer_restricciones_ia
+from ai_auditor import dispatch_telegram_alert, inspeccionar_autoconstruccion_ia
 
 TELEGRAM_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "").strip()
 GEMINI_KEY = os.getenv("GEMINI_API_KEY", "").strip()
@@ -65,74 +64,6 @@ def descargar_adjunto(msg: Dict[str, Any]) -> Tuple[Optional[bytes], Optional[st
         return resp.read(), mime_type, file_name
 
 
-def item_a_dict(item: Any) -> Dict[str, Any]:
-    if hasattr(item, "model_dump"):
-        return item.model_dump()
-    if isinstance(item, dict):
-        return item
-    return {}
-
-
-def formatear_respuesta(resultado: Dict[str, Any]) -> str:
-    rep_seg = resultado.get("rep_seg", {})
-
-    if resultado.get("bloqueado"):
-        patron = rep_seg.get("patron_inyeccion_detectado", "patron sospechoso")
-        return (
-            "BLOQUEADO POR SEGURIDAD (OWASP LLM01)\n"
-            f"Se detecto un posible intento de Prompt Injection ({patron}).\n"
-            "El mensaje no fue enviado al modelo de IA. Requiere revision manual del ingeniero."
-        )
-
-    redacciones = rep_seg.get("total_redacciones", 0)
-    num_rag = len(resultado.get("rag_fragments", []))
-    resumen = resultado.get("resumen_operativo", "").strip()
-    items = resultado.get("items", [])
-
-    lineas = [
-        "ANALISIS TECNICO DE CAMPO (DLP + RAG)",
-        f"Escudo DLP: {redacciones} dato(s) sensible(s) protegidos antes de consultar la IA.",
-        f"Base normativa (solo lectura): {num_rag} fragmento(s) consultados.",
-    ]
-
-    if resumen:
-        lineas.append(f"\nResumen:\n{resumen}")
-
-    if items:
-        lineas.append(f"\nRestricciones / Hallazgos ({len(items)}):")
-        for idx, raw_item in enumerate(items[:5], 1):
-            it = item_a_dict(raw_item)
-            actividad = (
-                it.get("actividad")
-                or it.get("restriccion")
-                or it.get("descripcion")
-                or "Hallazgo detectado"
-            )
-            categoria = it.get("categoria", "GENERAL")
-            norma = it.get("norma_id") or it.get("norma_fuente") or ""
-            seccion = it.get("norma_seccion") or ""
-            accion = (
-                it.get("borrador_accion")
-                or it.get("accion_recomendada")
-                or it.get("borrador_rfi")
-                or ""
-            )
-
-            bloque = f"\n{idx}. {actividad} [{categoria}]"
-            if norma:
-                bloque += f"\n   Norma: {norma}" + (f" ({seccion})" if seccion else "")
-            if accion:
-                bloque += f"\n   Accion sugerida (requiere validacion): {accion}"
-            lineas.append(bloque)
-
-    detalle = resultado.get("detalle", "")
-    if detalle:
-        lineas.append(f"\nEstado: {detalle}")
-
-    lineas.append("\nHuman-in-the-Loop: Este reporte es apoyo tecnico y no reemplaza la aprobacion del ingeniero.")
-    return "\n".join(lineas)
-
-
 def enviar_seguro(chat_id: int, texto: str) -> None:
     res = dispatch_telegram_alert(str(chat_id), texto, TELEGRAM_TOKEN)
     if not res.get("delivered"):
@@ -177,16 +108,31 @@ def iniciar_bot() -> None:
                     texto = "Analiza esta evidencia tecnica de obra adjunta y reporta hallazgos o incumplimientos normativos."
 
                 print(f"Chat {chat_id} | texto={len(texto)} chars | adjunto={file_name or 'ninguno'}")
-                resultado = extraer_restricciones_ia(
+                res, err = inspeccionar_autoconstruccion_ia(
                     texto_crudo=texto,
                     api_key=GEMINI_KEY,
-                    fecha_hoy=date.today(),
+                    pisos=2,
                     uploaded_bytes=file_bytes,
                     uploaded_mime=file_mime,
-                    uploaded_name=file_name,
                 )
-                respuesta = formatear_respuesta(resultado)
-                enviar_seguro(chat_id, respuesta)
+                if err:
+                    enviar_seguro(chat_id, f"Aviso: {err}")
+                else:
+                    pasos = "\n".join(
+                        f"{i}. {accion}"
+                        for i, accion in enumerate(res["acciones_inmediatas"], 1)
+                    )
+                    respuesta = (
+                        f"ObraLab Guard — {res['semaforo']}\n"
+                        f"{res['titulo_corto']}\n\n"
+                        f"Qué se ve: {res['que_se_ve']}\n"
+                        f"Riesgo sísmico: {res['riesgo_sismico']}\n\n"
+                        f"Qué hacer antes de continuar:\n{pasos}\n\n"
+                        f"Ahorro estimado hoy: S/ {res['impacto']['ahorro']:,}\n"
+                        f"Norma: {res['norma_id']}\n"
+                        f"Ingeniero civil: {res['cuando_llamar_ingeniero']}"
+                    )
+                    enviar_seguro(chat_id, respuesta)
 
         except KeyboardInterrupt:
             print("\nBot detenido.")
