@@ -1,0 +1,146 @@
+[
+  {
+    "id": "RNE-GE030-ART1-01",
+    "fuente": "RNE Norma GE.030 – Calidad de la Construcción",
+    "seccion": "Capítulo I y II: Disposiciones Generales y Criterios de Calidad",
+    "tema": "Aseguramiento de calidad y cumplimiento de requisitos de obra",
+    "contenido": "La calidad de la construcción exige que los proyectos cumplan con las características y especificaciones aprobadas en el expediente técnico y en el Reglamento Nacional de Edificaciones. Ninguna partida constructiva debe ejecutarse sin contar con planos vigentes debidamente aprobados y criterios de aceptación verificables.",
+    "url_oficial": "https://www.gob.pe/institucion/vivienda/informes-publicaciones/2309793-reglamento-nacional-de-edificaciones-rne",
+    "tipo_dato": "Publico oficial"
+  },
+  {
+    "id": "RNE-GE030-CAP3-02",
+    "fuente": "RNE Norma GE.030 – Calidad de la Construcción",
+    "seccion": "Capítulo III: Responsabilidades del Constructor y Supervisión",
+    "tema": "Control de procesos, materiales y trazabilidad documental",
+    "contenido": "El constructor es responsable de implementar controles de calidad sobre materiales, equipos y procedimientos constructivos, manteniendo registros documentales trazables. La supervisión debe verificar oportunamente el cumplimiento de los requisitos técnicos antes de autorizar la continuidad hacia las etapas siguientes de la obra.",
+    "url_oficial": "https://www.gob.pe/institucion/vivienda/informes-publicaciones/2309793-reglamento-nacional-de-edificaciones-rne",
+    "tipo_dato": "Publico oficial"
+  },
+  {
+    "id": "RNE-GE030-CAP4-03",
+    "fuente": "RNE Norma GE.030 – Calidad de la Construcción",
+    "seccion": "Capítulo IV: Criterios de Aceptación y No Conformidades",
+    "tema": "Acciones correctivas ante observaciones técnicas en campo",
+    "contenido": "Cuando un material, ensayo o elemento ejecutado presente desviaciones o carezca de certificación válida, debe registrarse como observación o no conformidad y resolverse formalmente antes de proseguir con trabajos dependientes que puedan quedar ocultos o comprometer la seguridad estructural.",
+    "url_oficial": "https://www.gob.pe/institucion/vivienda/informes-publicaciones/2309793-reglamento-nacional-de-edificaciones-rne",
+    "tipo_dato": "Publico oficial"
+  },
+  {
+    "id": "RNE-E060-CAP5-01",
+    "fuente": "RNE Norma E.060 – Concreto Armado",
+    "seccion": "Capítulo 5: Calidad del concreto, mezclado y colocación (Art. 5.6)",
+    "tema": "Frecuencia y evaluación de ensayos de resistencia a la compresión",
+    "contenido": "Las muestras para las pruebas de resistencia en compresión de cada clase de concreto colocado cada día deben tomarse no menos de una vez al día, ni menos de una vez por cada 50 m3 de concreto, ni menos de una vez por cada 300 m2 de superficie de losas o muros. Si el volumen total de una clase dada de concreto es tal que la frecuencia de ensayos proporciona menos de cinco ensayos de resistencia, las muestras deben tomarse de no menos de cinco tandas seleccionadas al azar.",
+    "url_oficial": "https://ww3.vivienda.gob.pe/DGPRVU/docs/RNE/T%C3%ADtulo%20III%20Edificaciones/54%20E.060%20CONCRETO%20ARMADO%20DS%20N%C2%B0%20010-2009%20(1).pdf",
+    "tipo_dato": "Publico oficial"
+  },
+  {
+    "id": "RNE-E060-CAP5-02",
+    "fuente": "RNE Norma E.060 – Concreto Armado",
+    "seccion": "Capítulo 5: Criterios de aceptación del concreto (Art. 5.6.3 y 5.6.5)",
+    "tema": "Evaluación de probetas y medidas ante resistencia deficiente",
+    "contenido": "La resistencia del concreto se considera satisfactoria si el promedio de cualquier conjunto de tres ensayos consecutivos iguala o supera el f'c especificado y ningún ensayo individual está por debajo de f'c en más de 3.5 MPa (35 kg/cm2) para concretos hasta 35 MPa. Ante resultados deficientes o dudas de dosificación en obra, deben aplicarse medidas correctivas inmediatas y verificación estructural.",
+    "url_oficial": "https://ww3.vivienda.gob.pe/DGPRVU/docs/RNE/T%C3%ADtulo%20III%20Edificaciones/54%20E.060%20CONCRETO%20ARMADO%20DS%20N%C2%B0%20010-2009%20(1).pdf",
+    "tipo_dato": "Publico oficial"
+  },
+  {
+    "id": "RNE-E060-CAP7-01",
+    "fuente": "RNE Norma E.060 – Concreto Armado",
+    "seccion": "Capítulo 7: Detalles del refuerzo (Art. 7.5 y 7.7)",
+    "tema": "Recubrimiento mínimo, colocación de acero y liberación previa al vaciado",
+    "contenido": "Antes de colocar el concreto, el acero de refuerzo debe estar libre de contaminantes perjudiciales, debidamente posicionado con espaciadores y cumpliendo los recubrimientos mínimos de protección estructural exigidos según exposición ambiental y tipo de elemento.",
+    "url_oficial": "https://ww3.vivienda.gob.pe/DGPRVU/docs/RNE/T%C3%ADtulo%20III%20Edificaciones/54%20E.060%20CONCRETO%20ARMADO%20DS%20N%C2%B0%20010-2009%20(1).pdf",
+    "tipo_dato": "Publico oficial"
+  },
+  {
+    "id": "RNE-G050-SEG-01",
+    "fuente": "RNE Norma G.050 – Seguridad durante la Construcción",
+    "seccion": "Requisitos del Lugar de Trabajo: Accesos, Tránsito y Permisos",
+    "tema": "Autorizaciones viales, ingreso de mixers y señalización en obra",
+    "contenido": "El ingreso, circulación y maniobra de vehículos pesados y camiones mezcladores en obra requiere vías de acceso seguras, señalización preventiva, vigías autorizados y permisos municipales o de desvío vehicular vigentes cuando se ocupe la vía pública.",
+    "url_oficial": "https://www.gob.pe/institucion/vivienda/informes-publicaciones/2309793-reglamento-nacional-de-edificaciones-rne",
+    "tipo_dato": "Publico oficial"
+  },
+  {
+    "id": "RNE-G050-IZAJE-02",
+    "fuente": "RNE Norma G.050 – Seguridad durante la Construcción",
+    "seccion": "Equipos de Izaje y Grúas Torre",
+    "tema": "Inspección mecánica, mantenimiento preventivo y maniobras seguras",
+    "contenido": "Toda grúa torre o equipo de elevación debe contar con mantenimiento preventivo al día y verificación operativa de frenos, cables y dispositivos de seguridad antes de realizar maniobras de izaje. Ante falla mecánica o parada preventiva, debe suspenderse la carga y activarse un plan alterno validado.",
+    "url_oficial": "https://www.gob.pe/institucion/vivienda/informes-publicaciones/2309793-reglamento-nacional-de-edificaciones-rne",
+    "tipo_dato": "Publico oficial"
+  },
+  {
+    "id": "MTC-EM2016-AGR-01",
+    "fuente": "Manual de Carreteras: Ensayo de Materiales (R.D. N.° 18-2016-MTC/14)",
+    "seccion": "Sección Agregados: Humedad, Absorción y Peso Específico",
+    "tema": "Control de humedad libre en agregados y corrección de agua de mezclado",
+    "contenido": "La determinación del contenido de humedad y la absorción de los agregados finos y gruesos es indispensable para corregir las proporciones de agua y agregados en obra. Un exceso de agua superficial no descontado de la tanda incrementa la relación agua/cemento efectiva y reduce directamente la resistencia mecánica del concreto.",
+    "url_oficial": "https://www.gob.pe/institucion/mtc/normas-legales/4442276-18-2016-mtc-14",
+    "tipo_dato": "Publico oficial"
+  },
+  {
+    "id": "MTC-EM2016-LAB-02",
+    "fuente": "Manual de Carreteras: Ensayo de Materiales (R.D. N.° 18-2016-MTC/14)",
+    "seccion": "Protocolos de Muestreo y Validación de Ensayos de Laboratorio",
+    "tema": "Integridad y trazabilidad de certificados de laboratorio de materiales",
+    "contenido": "Los ensayos de control de suelos, agregados y concreto deben ejecutarse conforme a procedimientos estandarizados y documentarse en reportes trazables debidamente suscritos por el laboratorio o responsable técnico. Un certificado sin firma o con parámetros físicos incongruentes exige verificación antes de aceptar el lote.",
+    "url_oficial": "https://www.gob.pe/institucion/mtc/normas-legales/4442276-18-2016-mtc-14",
+    "tipo_dato": "Publico oficial"
+  },
+  {
+    "id": "BIM-MEF-CDE-01",
+    "fuente": "Guía Nacional BIM (Plan BIM Perú – MEF)",
+    "seccion": "Gestión de la Información y Entorno Común de Datos (CDE)",
+    "tema": "Estados de información (En Trabajo, Compartido, Publicado) y control de versiones",
+    "contenido": "En el Entorno Común de Datos (CDE), toda información técnica atraviesa estados controlados de revisión y aprobación antes de pasar al estado Publicado. Solo la documentación aprobada y publicada en la versión vigente debe utilizarse para ejecución en obra, evitando retrabajos por planos obsoletos o sin firma del calculista.",
+    "url_oficial": "https://www.mef.gob.pe/contenidos/inv_publica/anexos/anexo_RD003_2023EF6301.pdf",
+    "tipo_dato": "Publico oficial"
+  },
+  {
+    "id": "BIM-MEF-ICE-02",
+    "fuente": "Guía Nacional BIM (Plan BIM Perú – MEF)",
+    "seccion": "Coordinación Multidisciplinaria y Gestión de Interferencias",
+    "tema": "Resolución temprana de interferencias, RFIs y trazabilidad de decisiones",
+    "contenido": "La coordinación colaborativa entre especialidades permite detectar interferencias entre estructuras, arquitectura e instalaciones antes de llegar a campo. Cada conflicto detectado debe formalizarse mediante solicitudes de información (RFI) trazables con responsable, plazo límite de respuesta y registro de decisión aprobada.",
+    "url_oficial": "https://www.mef.gob.pe/contenidos/inv_publica/anexos/anexo_RD003_2023EF6301.pdf",
+    "tipo_dato": "Publico oficial"
+  },
+  {
+    "id": "ENIA-2026-HUM-01",
+    "fuente": "ENIA 2026–2030 (R.M. N.° 152-2026-PCM)",
+    "seccion": "Principios Éticos: IA Centrada en el Ser Humano y Supervisión",
+    "tema": "Asistencia técnica verificable con decisión final humana (Human-in-the-Loop)",
+    "contenido": "Los sistemas de inteligencia artificial deben diseñarse como herramientas de apoyo centradas en la persona, garantizando transparencia, explicabilidad y supervisión humana efectiva. En decisiones críticas de ingeniería y seguridad, la IA no debe sustituir el juicio profesional ni ejecutar aprobaciones autónomas sin validación del responsable.",
+    "url_oficial": "https://www.gob.pe/institucion/pcm/informes-publicaciones/8408055-estrategia-nacional-de-inteligencia-artificial-2026-2030",
+    "tipo_dato": "Publico oficial"
+  },
+  {
+    "id": "LEY29733-PRIV-01",
+    "fuente": "Ley N.° 29733 y D.S. N.° 016-2024-JUS (ANPD / MINJUSDH)",
+    "seccion": "Protección de Datos Personales y Minimización (Art. 22-25 del Reglamento)",
+    "tema": "Anonimización y sanitización de identificadores personales antes de usar IA",
+    "contenido": "El tratamiento de datos en flujos digitales debe respetar los principios de finalidad, proporcionalidad y seguridad, minimizando la exposición de identificadores personales como DNI, RUC, números telefónicos, correos electrónicos y ubicaciones mediante anonimización previa antes de consultar modelos externos.",
+    "url_oficial": "https://www.gob.pe/institucion/anpd/informes-publicaciones/8055470-ij-n-052-2025-jus-dgtaipd-sobre-la-inclusion-de-los-articulos-22-al-25-del-reglamento-de-la-ley-n-29733-ley-de-proteccion-de-datos-personales-aprobado-por-el-decreto-supremo-n-016-2024-jus",
+    "tipo_dato": "Publico oficial"
+  },
+  {
+    "id": "OWASP-LLM01-01",
+    "fuente": "OWASP Top 10 for LLM & GenAI Applications",
+    "seccion": "LLM01: Prompt Injection (Inyección Directa e Indirecta en RAG)",
+    "tema": "Aislamiento de contexto no confiable y base RAG en modo solo lectura",
+    "contenido": "Para mitigar inyecciones de prompt directas o indirectas, la base de conocimiento RAG debe operar en modo solo lectura con fragmentos curados, separando estrictamente la normativa oficial (<normativa_oficial>) de los datos externos ingresados por usuarios (<datos_obra_no_confiables>) junto con filtros preventivos de directivas adversariales.",
+    "url_oficial": "https://genai.owasp.org/initiative/owasp-top-10-for-llm-and-genai/",
+    "tipo_dato": "Publico oficial"
+  },
+  {
+    "id": "OWASP-LLM02-06",
+    "fuente": "OWASP Top 10 for LLM & GenAI Applications",
+    "seccion": "LLM02: Sensitive Information Disclosure y LLM06: Excessive Agency",
+    "tema": "Sanitización DLP de credenciales y límite a acciones autónomas",
+    "contenido": "El pipeline de IA generativa debe aplicar prevención de fuga de datos (DLP) para redactar tokens, llaves API y contraseñas antes del prompt (LLM02), y restringir la agencia excesiva (LLM06) asegurando que cálculos críticos y envíos externos permanezcan deterministas y sujetos a aprobación explícita humana.",
+    "url_oficial": "https://genai.owasp.org/initiative/owasp-top-10-for-llm-and-genai/",
+    "tipo_dato": "Publico oficial"
+  }
+]
