@@ -142,8 +142,7 @@
     "contenido": "El pipeline de IA generativa debe aplicar prevención de fuga de datos (DLP) para redactar tokens, llaves API y contraseñas antes del prompt (LLM02), y restringir la agencia excesiva (LLM06) asegurando que cálculos críticos y envíos externos permanezcan deterministas y sujetos a aprobación explícita humana.",
     "url_oficial": "https://genai.owasp.org/initiative/owasp-top-10-for-llm-and-genai/",
     "tipo_dato": "Publico oficial"
-  }
-  
+  },
   {
     "id": "RNE-E070-MURO-01",
     "fuente": "RNE Norma E.070 – Albañilería Confinada",
