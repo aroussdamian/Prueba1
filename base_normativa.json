@@ -143,4 +143,32 @@
     "url_oficial": "https://genai.owasp.org/initiative/owasp-top-10-for-llm-and-genai/",
     "tipo_dato": "Publico oficial"
   }
+  
+  {
+    "id": "RNE-E070-MURO-01",
+    "fuente": "RNE Norma E.070 – Albañilería Confinada",
+    "seccion": "Art. 5 y 11: Unidades para Muros Portantes",
+    "tema": "Prohibición de ladrillo pandereta en muros portantes sísmicos",
+    "contenido": "En zonas sísmicas, los muros portantes que cargan techos deben levantarse con ladrillo sólido (King Kong). El ladrillo pandereta (hueco tubular) es frágil ante sismos y solo se permite en tabiques no portantes.",
+    "url_oficial": "https://www.gob.pe/institucion/vivienda/informes-publicaciones/2309793-reglamento-nacional-de-edificaciones-rne",
+    "tipo_dato": "Publico oficial"
+  },
+  {
+    "id": "RNE-E070-CONF-02",
+    "fuente": "RNE Norma E.070 – Albañilería Confinada",
+    "seccion": "Art. 10 y 11: Confinamiento Muro-Columna y Juntas",
+    "tema": "Endentado muro-columna y juntas de mortero",
+    "contenido": "Todo muro portante debe quedar confinado por columnas y vigas vaciadas después de asentar el muro, con endentado alternado (máx. 5 cm) o mechas de anclaje y juntas uniformes de 1.0 a 1.5 cm.",
+    "url_oficial": "https://www.gob.pe/institucion/vivienda/informes-publicaciones/2309793-reglamento-nacional-de-edificaciones-rne",
+    "tipo_dato": "Publico oficial"
+  },
+  {
+    "id": "RNE-E070-DIAG-03",
+    "fuente": "RNE Norma E.070 y E.030 – Evaluación Post-Sismo",
+    "seccion": "Daño Estructural vs. Fisura Superficial",
+    "tema": "Grietas diagonales a 45° en muros tras un sismo",
+    "contenido": "Las grietas diagonales (~45° o en X) que atraviesan muros o parten desde esquinas de ventanas indican falla por fuerza cortante sísmica y requieren evaluación presencial de un ingeniero civil antes de habitar o resanar.",
+    "url_oficial": "https://www.gob.pe/institucion/vivienda/informes-publicaciones/2309793-reglamento-nacional-de-edificaciones-rne",
+    "tipo_dato": "Publico oficial"
+  }
 ]
