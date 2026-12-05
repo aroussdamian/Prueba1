@@ -1,0 +1,74 @@
+[
+  {
+    "id": "LCE-VAL-01",
+    "fuente": "Ley N.° 32069, Ley General de Contrataciones Públicas, y su Reglamento (D.S. N.° 009-2025-EF)",
+    "entidad": "OSCE / MEF",
+    "seccion": "Ley art. 67 (pagos) · Reglamento art. 210 (pago de valorizaciones en contratos de obra), modificado por D.S. N.° 001-2026-EF (08/01/2026)",
+    "tema": "Las valorizaciones se formulan según los metrados realmente ejecutados",
+    "contenido": "Según el Reglamento (art. 210), durante la ejecución de la obra las valorizaciones se formulan en función de los metrados ejecutados, aplicando las partidas y precios unitarios del presupuesto contractual, más gastos generales, utilidad e IGV cuando corresponda. Las valorizaciones pueden incluir adicionales aprobados, mayores metrados u otras modificaciones contractuales. La valorización es la cuantificación económica de un avance físico en un periodo. Por tanto, el pago debe corresponder a avance físico realmente ejecutado; el plazo de pago de valorizaciones lo fija el Reglamento. Esta norma reemplazó a la anterior Ley de Contrataciones del Estado (Ley 30225).",
+    "url_oficial": "https://lpderecho.pe/reglamento-de-la-ley-32069-ley-general-de-contrataciones-publicas/",
+    "tipo_dato": "Resumen en palabras propias",
+    "estado_verificacion": "Artículos verificados en texto consolidado (fuente secundaria). Contrastar con El Peruano antes de usar en un informe real.",
+    "verificado_el": "2026-12-05"
+  },
+  {
+    "id": "CGR-INFOBRAS-01",
+    "fuente": "Contraloría General de la República — Directiva N.° 005-2023-CG/GMPL (R.C. N.° 185-2023-CG) y Directiva N.° 017-2023-CG/GMPL",
+    "entidad": "Contraloría General",
+    "seccion": "Gestión del registro de obras públicas en INFOBRAS; obras por administración directa y Cuaderno de Obra Digital",
+    "tema": "Registro obligatorio y mensual del avance de obras públicas; participación ciudadana",
+    "contenido": "Todas las entidades públicas que ejecutan obras son responsables de registrar y actualizar la información de ejecución en INFOBRAS de forma mensual hasta su finalización, sea cual sea la modalidad de ejecución. La información registrada tiene carácter de declaración jurada. La ciudadanía puede consultar el estado de las obras y registrar comentarios, y la Contraloría verifica lo registrado y puede disponer servicios de control a las entidades que no registren oportunamente. Para obras por administración directa, la Directiva 017-2023 exige además mantener actualizada la información y usar el Cuaderno de Obra Digital vinculado al código INFOBRAS.",
+    "url_oficial": "https://www.gob.pe/10795-conocer-el-estado-de-las-obras-publicas-en-todo-el-peru-infobras",
+    "tipo_dato": "Resumen en palabras propias",
+    "estado_verificacion": "Verificado en el portal oficial gob.pe y documentos de la Contraloría. Sin números de artículo; verificar numerales exactos si se citan.",
+    "verificado_el": "2026-12-05"
+  },
+  {
+    "id": "LCE-ADIC-02",
+    "fuente": "Ley N.° 32069 (art. 64) y Reglamento D.S. N.° 009-2025-EF (art. 194 y art. 210)",
+    "entidad": "OSCE / MEF",
+    "seccion": "Reglas para la aprobación de prestaciones adicionales; valorización de adicionales aprobados",
+    "tema": "Los adicionales de obra requieren aprobación previa conforme a la norma antes de ejecutarse y pagarse",
+    "contenido": "El art. 64 de la Ley 32069 regula las reglas para aprobar prestaciones adicionales y fija límites porcentuales sobre el monto contractual (por ejemplo, su numeral 64.1 permite hasta 25% del monto original en bienes, servicios y consultorías, siempre que sean indispensables para la finalidad del contrato). Los límites y el procedimiento aplicables a obras están en el art. 64 y en el Reglamento (art. 194 para el sistema de solo construcción). El Reglamento (art. 210) indica que en las valorizaciones se incluyen los adicionales solo cuando provienen de una modificación contractual aprobada. NO se verificaron aquí los numerales exactos para obras; no afirmes porcentajes para obras.",
+    "url_oficial": "https://lpderecho.pe/ley-general-de-contrataciones-publicas-actualizada/",
+    "tipo_dato": "Resumen en palabras propias",
+    "estado_verificacion": "Parcial: art. 64.1 y art. 210 verificados; numerales para obras pendientes de contrastar.",
+    "verificado_el": "2026-12-05"
+  },
+  {
+    "id": "RNE-GE030-CAL-01",
+    "fuente": "RNE Norma GE.030 Calidad de la Construcción (Título I Generalidades) y Norma E.060 Concreto Armado",
+    "entidad": "MVCS",
+    "seccion": "Referencia a normas técnicas de calidad; texto de criterios de aceptación pendiente de verificar",
+    "tema": "Calidad de partidas ejecutadas (por ejemplo cangrejeras o segregación en concreto)",
+    "contenido": "La Norma GE.030 Calidad de la Construcción forma parte del Reglamento Nacional de Edificaciones, y la norma técnica de concreto armado es la E.060. En este paquete NO se verificó el texto de sus criterios de aceptación y rechazo. Úsala solo como referencia a la norma, sin citar artículos. La evaluación de una partida defectuosa debe apoyarse en las especificaciones técnicas del expediente de la obra y en la verificación del supervisor.",
+    "url_oficial": "https://www.gob.pe/institucion/munisantamariadelmar/colecciones/4909-reglamento-nacional-de-edificaciones-licencia-de-edificacion?sheet=2",
+    "tipo_dato": "Referencia sin texto verificado",
+    "estado_verificacion": "PENDIENTE: pegar aquí el texto literal de GE.030/E.060 desde el RNE oficial.",
+    "verificado_el": "2026-12-05"
+  },
+  {
+    "id": "RNE-G050-SEG-01",
+    "fuente": "RNE Norma G.050 Seguridad durante la Construcción (D.S. N.° 010-2009-VIVIENDA) y D.S. N.° 011-2019-TR",
+    "entidad": "MVCS / MTPE",
+    "seccion": "Seguridad en obra; excavaciones y zanjas (permiso de excavación)",
+    "tema": "Seguridad en excavaciones y zanjas durante la construcción",
+    "contenido": "La Norma G.050 establece lineamientos de seguridad para las actividades de construcción y exige un plan de seguridad y salud en el trabajo en toda construcción. Su glosario incluye el permiso de excavación como autorización escrita para trabajos de excavaciones y zanjas. El Reglamento de Seguridad y Salud en el Trabajo del sector construcción es el D.S. 011-2019-TR. NO se verificaron aquí los numerales sobre cercos, señalización peatonal o protección de terceros en vía pública; no los cites con número de artículo.",
+    "url_oficial": "https://buenaventura.com/wp-content/uploads/2024/10/NORMA-G.050-Seguridad-durante-la-construccion-DS-N°-010-2009.pdf",
+    "tipo_dato": "Resumen en palabras propias",
+    "estado_verificacion": "Parcial: existencia, objeto y permiso de excavación verificados (copia PDF, fuente secundaria). Numerales pendientes.",
+    "verificado_el": "2026-12-05"
+  },
+  {
+    "id": "LEY29733-DEN-01",
+    "fuente": "Ley N.° 29733 de Protección de Datos Personales y su Reglamento (D.S. N.° 016-2024-JUS)",
+    "entidad": "MINJUSDH / ANPD",
+    "seccion": "Reglamento vigente desde el 31/03/2025; reemplazó al D.S. N.° 003-2013-JUS",
+    "tema": "Protección de datos personales del veedor o denunciante",
+    "contenido": "El D.S. 016-2024-JUS, publicado el 30/11/2024 y vigente desde el 31/03/2025, aprobó el nuevo Reglamento de la Ley 29733 y derogó el reglamento de 2013. Incorpora, entre otros, los principios de transparencia y responsabilidad proactiva y la evaluación de impacto como mecanismo preventivo. La anonimización de DNI, teléfonos, correos y coordenadas antes de enviar texto a un modelo de IA es una medida de minimización de datos que ObraLab aplica como buena práctica alineada con esta ley; no es una cita textual de la norma. La decisión final siempre corresponde a la autoridad competente.",
+    "url_oficial": "https://www.gob.pe/institucion/anpd/normas-legales/6554453-16-2024-jus",
+    "tipo_dato": "Resumen en palabras propias",
+    "estado_verificacion": "Norma y vigencia verificadas en fuentes oficiales y notas de prensa. La referencia anterior a la 'ENIA R.M. 152-2026-PCM' se eliminó por no poder verificarse.",
+    "verificado_el": "2026-12-05"
+  }
+]
