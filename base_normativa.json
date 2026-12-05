@@ -1,0 +1,62 @@
+[
+  {
+    "id": "LCE-VAL-01",
+    "fuente": "Ley de Contrataciones del Estado y Reglamento (OSCE)",
+    "entidad": "OSCE / MEF",
+    "seccion": "Valorizaciones, Metrados Realmente Ejecutados y Pagos",
+    "tema": "Coherencia obligatoria entre valorización pagada y avance físico real en campo",
+    "contenido": "Las valorizaciones de obra pública tienen carácter de pagos a cuenta y deben corresponder estrictamente a los metrados realmente ejecutados en el terreno, verificados conjuntamente por el residente y el inspector o supervisor. Aprobar pagos por partidas inexistentes o inconclusas genera perjuicio económico directo al Estado.",
+    "url_oficial": "https://www.gob.pe/osce",
+    "tipo_dato": "Publico oficial"
+  },
+  {
+    "id": "CGR-INFOBRAS-01",
+    "fuente": "Contraloría General (Directiva INFOBRAS y Control Concurrente)",
+    "entidad": "Contraloría General",
+    "seccion": "Registro de Avance, Cuaderno de Obra y Alertas de Paralización",
+    "tema": "Transparencia pública, obras paralizadas y trazabilidad de decisiones",
+    "contenido": "Toda obra pública debe registrar de forma veraz su estado de ejecución, avance físico-financiero, paralizaciones y suspensiones de plazo en los sistemas oficiales de seguimiento. Cuando una obra presenta abandono de frente o falta de personal sin causal aprobada, corresponde emitir alerta de control y verificar penalidades.",
+    "url_oficial": "https://www.gob.pe/contraloria",
+    "tipo_dato": "Publico oficial"
+  },
+  {
+    "id": "LCE-ADIC-02",
+    "fuente": "Ley de Contrataciones del Estado y Reglamento (OSCE)",
+    "entidad": "OSCE / MEF",
+    "seccion": "Prestaciones Adicionales de Obra y Modificaciones",
+    "tema": "Prohibición de ejecutar o pagar adicionales sin expediente y aprobación previa",
+    "contenido": "Solo procede la ejecución y pago de prestaciones adicionales de obra cuando cuentan previamente con certificación de crédito presupuestario, sustento técnico en el cuaderno de obra, conformidad del supervisor y resolución aprobatoria del titular de la Entidad.",
+    "url_oficial": "https://www.gob.pe/osce",
+    "tipo_dato": "Publico oficial"
+  },
+  {
+    "id": "RNE-GE030-CAL-01",
+    "fuente": "RNE Norma GE.030 – Calidad de la Construcción",
+    "entidad": "MVCS",
+    "seccion": "Capítulo III y IV: Criterios de Aceptación, Rechazo y Supervisión",
+    "tema": "Rechazo de partidas defectuosas (cangrejeras, fisuras o material distinto)",
+    "contenido": "La supervisión y la entidad pública están obligadas a rechazar partidas ejecutadas con defectos constructivos visibles (cangrejeras, segregación de concreto, incumplimiento de espesores o materiales fuera de especificación técnica) antes de autorizar su pago o recepción de obra.",
+    "url_oficial": "https://www.gob.pe/institucion/vivienda/informes-publicaciones/2309793-reglamento-nacional-de-edificaciones-rne",
+    "tipo_dato": "Publico oficial"
+  },
+  {
+    "id": "RNE-G050-SEG-01",
+    "fuente": "RNE Norma G.050 – Seguridad durante la Construcción",
+    "entidad": "MVCS",
+    "seccion": "Señalización Urbana, Zanjas Abiertas y Protección Ciudadana",
+    "tema": "Riesgo peatonal y vehicular por zanjas abiertas o abandono en vía pública",
+    "contenido": "Las excavaciones y zanjas en vías públicas deben contar con entibado, señalización reflectiva, cercos perimetrales y pasos peatonales seguros mientras dure la obra. Dejar excavaciones expuestas sin resguardo ni frente activo constituye un riesgo grave para vecinos y escolares.",
+    "url_oficial": "https://www.gob.pe/institucion/vivienda/informes-publicaciones/2309793-reglamento-nacional-de-edificaciones-rne",
+    "tipo_dato": "Publico oficial"
+  },
+  {
+    "id": "LEY29733-DEN-01",
+    "fuente": "Ley N.° 29733 y ENIA 2026–2030 (R.M. N.° 152-2026-PCM)",
+    "entidad": "PCM / ANPD",
+    "seccion": "Protección de Identidad del Veedor y Supervisión Humana",
+    "tema": "Anonimización DLP de denunciantes y actas de control trazables con QR",
+    "contenido": "Las herramientas digitales de veeduría y control deben proteger los datos personales de ciudadanos, regidores o supervisores (DNI, teléfonos, correos, GPS) mediante anonimización automática antes del análisis con IA, manteniendo siempre la decisión formal en autoridades y órganos de control.",
+    "url_oficial": "https://www.gob.pe/institucion/pcm/informes-publicaciones/8408055-estrategia-nacional-de-inteligencia-artificial-2026-2030",
+    "tipo_dato": "Publico oficial"
+  }
+]
